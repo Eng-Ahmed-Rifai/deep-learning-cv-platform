@@ -3853,3 +3853,8 @@
 ### 📊 Evaluation Log (2026-12-11)
 - Tested ResNet50 transfer learning on image dataset.
 - Validation Accuracy: 95.4% | Mean IoU: 0.88
+
+
+### 📊 Evaluation Log (2026-12-11)
+- Tested ResNet50 transfer learning on image dataset.
+- Validation Accuracy: 95.4% | Mean IoU: 0.88
